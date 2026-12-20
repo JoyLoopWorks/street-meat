@@ -6,20 +6,28 @@ Welcome to San Filet. Start a chase at the docks of Pier 07, lose the police in 
 
 ![Street Meat title screen overlooking Pier 07 in San Filet](san-filet.png)
 
-## Play the alpha
+## Play the Steam friends alpha
 
-1. Open [Releases](https://github.com/JoyLoopWorks/street-meat/releases) and expand **Assets** for the version you want.
-2. Download the Windows x64 ZIP whose name ends in `-standalone.zip`. GitHub’s automatic “Source code” archives only contain this page and its artwork.
-3. Extract the entire ZIP into a new folder. Keep the files together in a folder you can write to.
-4. Open **Play Street Meat.exe** and choose **Solo → Sandbox** to explore. The standalone build runs without Steam or the Godot editor.
+1. Sign in to Steam on Windows x64 and enable the Steam overlay. Everyone should use the same Street Meat version.
+2. Open [Releases](https://github.com/JoyLoopWorks/street-meat/releases) and download the newest **Steam ZIP** under **Assets**. Skip GitHub’s automatic source archives.
+3. Extract the entire ZIP to a new writable folder and open **Play Street Meat.exe**. The launcher uses .NET Framework 4.8.
+4. Have everyone leave the game open at the title screen before sending invites.
 
-For multiplayer, use the same version on every computer. Choose **Host Game** on one computer and **Join Game** with the host’s IP address on the others. Steam invites are unavailable in this edition.
+This alpha uses Valve’s shared [Spacewar test AppID 480](https://partner.steamgames.com/doc/sdk/api/example). Steam may display **Spacewar**. An invitation cannot reliably launch Street Meat from Steam while the game is closed.
+
+**Coming from the standalone alpha?** Download the Steam ZIP once and extract it separately. The older launcher only downloads standalone updates.
+
+## Invite friends
+
+- **Host** — Open **Friends → Friends only**. For custom rules, choose **Host Game → Steam lobby** first. In the ready room choose **Invite friends**.
+- **Guest** — Accept the Steam invite with Street Meat already running, then confirm in **Friends**.
+- **No overlay?** You can still use **Host Game** and **Join Game** by IP or play **Solo**.
 
 ## Updates
 
-Start the game with **Play Street Meat.exe**. The launcher checks this repository for a newer matching edition. Alpha builds can receive prereleases. It checks the ZIP against the SHA-256 digest supplied by GitHub and installs the new version beside the original. Leave the launcher in its original folder.
+Start the game with **Play Street Meat.exe**. The launcher checks this repository for a newer Steam build. Alpha builds can receive prereleases. It checks the ZIP against the SHA-256 digest supplied by GitHub and installs the new version beside the original. Leave the launcher in its original folder.
 
-If GitHub is unreachable, the launcher can still start the installed game. To skip the network check, run `& '.\Play Street Meat.exe' --offline` in PowerShell. Running `StreetMeat.exe` directly starts that folder’s version without checking for updates.
+If GitHub is unreachable, the launcher can still start the installed game. To skip the network check, run `& '.\Play Street Meat.exe' --offline` in PowerShell. Run `& .\StreetMeat.exe -- --steam` in PowerShell to play a specific folder without checking for updates.
 
 ## In San Filet
 
