@@ -4,7 +4,7 @@ Microsoft Store edition for Windows · Published by A* Studios · Effective Dece
 
 ## On your PC
 
-You can play solo without a Street Meat account. The game saves controls, appearance, audio and display settings on your PC. Local diagnostic logs may include errors, connection status and session IDs. These files can remain after you exit. With the game closed, you can delete the logs and the settings file (`player.cfg`). Deleting the settings file resets your preferences.
+You can play solo without a Street Meat account. The game saves controls, appearance, audio and display settings on your PC. Local diagnostic logs may include errors, connection status and session IDs. These files can remain after you exit. To inspect or remove them, close the game and open `%APPDATA%\Godot\app_userdata\Bad Boys` in File Explorer. Look for `player.cfg` and the `logs` folder. Windows may redirect these files to local app storage. Your Windows account permissions control access to these files. Deleting the settings file resets your preferences.
 
 This edition has no in-game ads, publisher analytics or automatic crash uploads. It does not send solo activity to the publisher.
 
@@ -12,9 +12,9 @@ This edition has no in-game ads, publisher analytics or automatic crash uploads.
 
 Players connect directly to a host. The host uses IP addresses and temporary player IDs to manage connections. Players share in-game names, appearance, actions and scores with the host and other players to run the match.
 
-The host receives chat messages and forwards public chat to the match and whispers to the intended recipient. Use a nickname, play on a trusted network and keep personal information out of chat.
+The Microsoft Store edition has no in-game text chat. Direct IP sessions do not encrypt game traffic or authenticate participants. Use a nickname and connect only to people you trust on a trusted local network. Choose Solo to avoid sharing gameplay data.
 
-Leaving ends live sharing. Street Meat has no central server that stores matches or chat. Other players may keep screenshots or messages. The publisher cannot delete those copies.
+Leaving ends live sharing. Street Meat has no central server that stores match history. Other players may keep screenshots or recordings. The publisher cannot delete those copies.
 
 ## Store and support
 
