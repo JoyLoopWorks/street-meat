@@ -37,7 +37,7 @@ Open **Esc → Cheat Menu** in solo play. All Guns, Unlimited Ammo and Invulnera
 
 Start the game with **Play Street Meat.exe**. The launcher checks this repository for a newer Steam build, verifies the ZIP against GitHub’s SHA-256 digest and installs the update beside the original. Leave the launcher in its original folder. Steam alpha 2 and 3 can update directly to 1.0.4.
 
-GitHub and Microsoft Store builds share a version number. For example, GitHub tag **v1.0.4** displays **1.0.4** in game. The corresponding Store build displays **1.0.4-win**. The Store handles its own updates, so availability can differ. Steam invitations are specific to the GitHub edition.
+GitHub and Microsoft Store builds share a version number. For example, GitHub tag **v1.0.4** displays **1.0.4** in game. The corresponding Store build displays **1.0.4-win**. The Store handles its own updates, so availability can differ. Starting with 1.0.6, the GitHub and Microsoft Store playtests both support Steam invitations and lobbies through Spacewar (480). Use matching versions and sign in to Steam for these features. Earlier Store builds support direct IP only for multiplayer. The Store edition has no in-game text chat and receives updates from Microsoft.
 
 If GitHub is unreachable, the launcher can still start the installed game. To skip the network check, run `& '.\Play Street Meat.exe' --offline` in PowerShell. Run `& .\StreetMeat.exe -- --steam` in PowerShell to play a specific folder without checking for updates.
 
