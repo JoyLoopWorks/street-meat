@@ -23,6 +23,10 @@ This alpha uses Valve’s shared [Spacewar test AppID 480](https://partner.steam
 - **Guest** — Accept the Steam invite with Street Meat already running, then confirm in **Friends**.
 - **No overlay?** You can still use **Host Game** and **Join Game** by IP or play **Solo**.
 
+## Optional cheats
+
+Open **Esc → Cheat Menu** in solo play. All Guns, Unlimited Ammo and Invulnerability start off.
+
 ## Updates
 
 Start the game with **Play Street Meat.exe**. The launcher checks this repository for a newer Steam build. Alpha builds can receive prereleases. It checks the ZIP against the SHA-256 digest supplied by GitHub and installs the new version beside the original. Leave the launcher in its original folder.
