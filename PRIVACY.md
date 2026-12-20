@@ -8,13 +8,19 @@ You can play solo without a Street Meat account. The game saves controls, appear
 
 This edition has no in-game ads, publisher analytics or automatic crash uploads. It does not send solo activity to the publisher.
 
+## Steam in version 1.0.6 and later
+
+Street Meat tries to connect to the Steam client when the game starts, before you choose a mode. If Steam is signed in, it may show you playing Spacewar (AppID 480), including during solo or direct IP play. To play without Steam presence, fully exit Steam before opening Street Meat.
+
+Steam multiplayer uses Steam IDs to check lobby membership and match connections to players. Other players may see your Steam display name. Lobby details include the host's Steam ID and game protocol version. Public lobbies can be discovered by other users of Spacewar. Choose a private lobby to restrict entry to invitees. Steam handles invitations, account information and network services under the [Steam Privacy Policy](https://store.steampowered.com/privacy_agreement/).
+
 ## Optional multiplayer
 
-Players connect directly to a host. The host uses IP addresses and temporary player IDs to manage connections. Players share in-game names, appearance, actions and scores with the host and other players to run the match.
+In direct IP matches, players connect directly to a host. The host uses IP addresses and temporary player IDs to manage connections. Players share in-game names, appearance, actions and scores with the host and other players to run the match.
 
 The Microsoft Store edition has no in-game text chat. Direct IP sessions do not encrypt game traffic or authenticate participants. Use a nickname and connect only to people you trust on a trusted local network. Choose Solo to avoid sharing gameplay data.
 
-Leaving ends live sharing. Street Meat has no central server that stores match history. Other players may keep screenshots or recordings. The publisher cannot delete those copies.
+Leaving a match ends gameplay updates to that match. Steam presence may continue while the game is open. Street Meat has no central server that stores match history. Other players may keep screenshots or recordings. The publisher cannot delete those copies.
 
 ## Store and support
 
