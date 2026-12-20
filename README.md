@@ -9,11 +9,17 @@ Welcome to San Filet. Start a chase at the docks of Pier 07, lose the police in 
 ## Play the alpha
 
 1. Open [Releases](https://github.com/JoyLoopWorks/street-meat/releases) and expand **Assets** for the version you want.
-2. Download the Windows x64 ZIP. GitHub’s automatic “Source code” archives only contain this page and its artwork.
-3. Extract the entire ZIP into a new folder. Keep `StreetMeat.exe` and `StreetMeat.pck` together.
-4. Run `StreetMeat.exe` and choose **Solo → Sandbox** to explore. The standalone build runs without Steam or the Godot editor.
+2. Download the Windows x64 ZIP whose name ends in `-standalone.zip`. GitHub’s automatic “Source code” archives only contain this page and its artwork.
+3. Extract the entire ZIP into a new folder. Keep the files together in a folder you can write to.
+4. Open **Play Street Meat.exe** and choose **Solo → Sandbox** to explore. The standalone build runs without Steam or the Godot editor.
 
 For multiplayer, use the same version on every computer. Choose **Host Game** on one computer and **Join Game** with the host’s IP address on the others. Steam invites are unavailable in this edition.
+
+## Updates
+
+Start the game with **Play Street Meat.exe**. The launcher checks this repository for a newer matching edition. Alpha builds can receive prereleases. It checks the ZIP against the SHA-256 digest supplied by GitHub and installs the new version beside the original. Leave the launcher in its original folder.
+
+If GitHub is unreachable, the launcher can still start the installed game. To skip the network check, run `& '.\Play Street Meat.exe' --offline` in PowerShell. Running `StreetMeat.exe` directly starts that folder’s version without checking for updates.
 
 ## In San Filet
 
